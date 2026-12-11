@@ -1,4 +1,2 @@
-# app-ads.txt for quietowlstudio.com
-# Add one line per ad network you use. Your ad network gives you the exact line.
-# AdMob example (replace with your own publisher ID from AdMob > Settings):
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+# app-ads.txt for quietowlstudio.com (Quiet Owl Studio)
+google.com, pub-1675164602068577, DIRECT, f08c47fec0942fa0
