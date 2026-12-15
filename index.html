@@ -16,43 +16,52 @@
 
   <main>
     <section class="hero">
-      <img src="logo-mark.svg" alt="">
-      <h1>Quiet Owl Studio</h1>
-      <p>Small, thoughtful games for your phone.</p>
+      <h1>Small, thoughtful games for your phone.</h1>
+      <div class="board" id="board"><img src="logo-mark.svg" alt="The Quiet Owl Studio owl"></div>
+      <p class="board-note" id="board-note" aria-live="polite"></p>
+      <button id="board-reset" hidden>New board</button>
     </section>
 
-    <section class="games">
-      <div class="game">
-        <img src="numberweave-icon.png" alt="Numberweave icon">
-        <h3>Numberweave: Math Crossword</h3>
-        <p>A calm, clever crossword made of sums. Fill every equation, across and down, and weave a picture with every level you finish. 10,000 levels and a new puzzle every day.</p>
-        <div class="stores">
-          <!-- When live, swap the span for: <a href="https://play.google.com/store/apps/details?id=com.temurixgames.numberweave">Google Play</a> -->
-          <span class="soon">Coming soon to Google Play</span>
+    <section class="band numberweave">
+      <div class="band-in">
+        <div>
+          <img class="icon" src="numberweave-icon.png" alt="">
+          <h2>Numberweave: Math Crossword</h2>
+          <p>A calm, clever crossword made of sums. Fill every equation, across and down, and weave a picture with every level you finish. 10,000 levels and a new puzzle every day.</p>
+          <p class="stores">
+            <!-- When live, swap the span for: <a href="https://play.google.com/store/apps/details?id=com.temurixgames.numberweave">Google Play</a> -->
+            <span class="soon">Coming soon to Google Play</span>
+          </p>
+          <p class="legal"><a href="privacy.html">Privacy policy</a> and <a href="terms.html">terms</a></p>
         </div>
-        <p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms</a></p>
+        <img class="shot" src="numberweave-shot.png" alt="Numberweave puzzle screen" width="1080" height="1920" loading="lazy">
       </div>
-      <img class="shot" src="numberweave-shot.png" alt="Numberweave puzzle screen">
-      <div class="game">
-        <img src="arrowquilt-icon.png" alt="Arrowquilt icon">
-        <h3>Arrowquilt: Arrow Puzzle</h3>
-        <p>Tap an arrow and it slides off the board, if nothing is in its way. Clear the tangle one arrow at a time and uncover the hidden picture. Over 1,000 levels, every one tested to be solvable.</p>
-        <div class="stores">
-          <span class="soon">Coming soon to Google Play and the App Store</span>
+    </section>
+
+    <section class="band arrowquilt">
+      <div class="band-in">
+        <div>
+          <img class="icon" src="arrowquilt-icon.png" alt="">
+          <h2>Arrowquilt: Arrow Puzzle</h2>
+          <p>Tap an arrow and it slides off the board, if nothing is in its way. Clear the tangle one arrow at a time and uncover the hidden picture. Over 1,000 levels, every one tested to be solvable.</p>
+          <p class="stores"><span class="soon">Coming soon to Google Play and the App Store</span></p>
+          <p class="legal"><a href="arrowquilt-privacy.html">Privacy policy</a></p>
         </div>
-        <p><a href="arrowquilt-privacy.html">Privacy policy</a></p>
+        <img class="shot" src="arrowquilt-shot.png" alt="Arrowquilt puzzle screen" width="1080" height="1920" loading="lazy">
       </div>
-      <img class="shot" src="arrowquilt-shot.png" alt="Arrowquilt puzzle screen">
-      <div class="game">
-        <img src="orbithop-icon.png" alt="Orbit Hop icon">
-        <h3>Orbit Hop: Space Jump</h3>
-        <p>One tap launches your ship from planet to planet. Time it right for a perfect landing, chain perfects into combos, and collect cute ships as you hop through space. A Star Pass brings new rewards each season.</p>
-        <div class="stores">
-          <span class="soon">Coming soon to Google Play</span>
+    </section>
+
+    <section class="band orbithop">
+      <div class="band-in">
+        <div>
+          <img class="icon" src="orbithop-icon.png" alt="">
+          <h2>Orbit Hop: Space Jump</h2>
+          <p>One tap launches your ship from planet to planet. Time it right for a perfect landing, chain perfects into combos, and collect cute ships as you hop through space. A Star Pass brings new rewards each season.</p>
+          <p class="stores"><span class="soon">Coming soon to Google Play</span></p>
+          <p class="legal"><a href="orbithop-privacy.html">Privacy policy</a></p>
         </div>
-        <p><a href="orbithop-privacy.html">Privacy policy</a></p>
+        <img class="shot" src="orbithop-shot.png" alt="Orbit Hop: a rocket hopping between smiling planets" width="1080" height="1920" loading="lazy">
       </div>
-      <img class="shot" src="orbithop-shot.png" alt="Orbit Hop: a rocket hopping between smiling planets">
     </section>
   </main>
 
@@ -60,5 +69,6 @@
     <a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a>
     © 2026 Quiet Owl Studio
   </footer>
+  <script src="play.js"></script>
 </body>
 </html>
