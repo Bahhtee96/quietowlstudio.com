@@ -42,11 +42,14 @@
       "upcoming": false
     },
     {
+      "id": "ninelives",
       "name": "Nine Lives",
-      "tag": "Rooftop arcade",
-      "description": "Leap across the rooftops at twilight. How far can nine lives take you?",
-      "upcoming": true,
-      "status": "In development"
+      "tag": "Rooftop cat jump",
+      "description": "Hold, let go and leap. Guide a cat with nine lives over the rooftops of 18 sleeping cities, from the Old Town to Paris, Kyoto and Samarkand. Collect fish, make friends with 30 cats, and come back each night for a new run.",
+      "status": "Coming soon to Google Play",
+      "icon": "ninelives-icon.png",
+      "shot": "ninelives-shot.png",
+      "upcoming": false
     },
     {
       "name": "Hero Ascension",

@@ -68,6 +68,8 @@ nav a:hover { color: #ffdc87; }
 .orbithop a { color: #F3B387; }
 .murimbackpack { --bg: #2A1A10; --soon: #ffffff24; color: #F6E8D2; }
 .murimbackpack a { color: #FFC23D; }
+.ninelives { --bg: #12204A; --soon: #ffffff24; color: #EEF0FF; }
+.ninelives a { color: #FFDC87; }
 
 /* Support, privacy and terms pages */
 .doc { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }

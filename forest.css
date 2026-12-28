@@ -26,7 +26,7 @@
 .shelf h2,#arcade h2 {font-size:clamp(34px,3.6vw,52px);letter-spacing:-.03em;margin:0 0 28px}
 .shelf h2 {display:flex;align-items:center;gap:28px}
 .shelf h2:after {content:"";height:1px;background:linear-gradient(90deg,#efcd875c,transparent);flex:1}
-.cards {display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,30px)}
+.cards {display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(14px,2vw,30px)}
 .card {color:inherit;text-decoration:none;min-width:0}
 .card img {display:block;width:100%;aspect-ratio:1;border-radius:9%;outline:1px solid #fff2;outline-offset:-1px;transition:transform .24s}
 .card:hover img {transform:translateY(-5px)}
@@ -47,7 +47,7 @@ dialog::backdrop {background:#01081cda}
 body:has(dialog[open]) {overflow:hidden}
 .close {top:12px;right:12px;z-index:2;background:var(--night);font-size:24px}
 .band {color:#202842}
-.orbithop,.murimbackpack {color:#fff8e6}
+.orbithop,.murimbackpack,.ninelives {color:#fff8e6}
 .band .band-in {padding:60px 6%;gap:6%}
 #intro video {display:block;width:min(90vw,72vh);height:auto}
 @media(min-width:1968px){.scene{right:50%;transform:translateX(50%);mask-image:linear-gradient(90deg,transparent,black 12% 92%,transparent)}}
@@ -82,7 +82,7 @@ dialog:has(.band) {width:850px}
   dialog .band .shot {order:0;max-width:260px;margin:auto}
 }
 .legal a {color:#763910}
-.orbithop .legal a,.murimbackpack .legal a {color:var(--gold)}
+.orbithop .legal a,.murimbackpack .legal a,.ninelives .legal a {color:var(--gold)}
 
 /* The transparent buttons sit in the same coordinate space as the painting. */
 .view {z-index:0}
@@ -135,9 +135,10 @@ body:not(.quiet) .card:is(:hover,:focus-visible,:active,.preview) b {opacity:1}
 .arrowquilt i:nth-child(1){--y:-180px}.arrowquilt i:nth-child(2){--x:180px}.arrowquilt i:nth-child(3){--y:180px}.arrowquilt i:nth-child(4){--x:-180px}
 @keyframes escape {40%{transform:none}80%{transform:translate(var(--x,0),var(--y,0));opacity:0}}
 .orbithop b {background:radial-gradient(circle,#fff2a2 4%,#ff942689 6%,#010d2f99 23%)}
-.orbithop i,.murimbackpack i {position:absolute;color:#80ecff;animation:orbit 4s linear infinite;transform:rotate(calc(var(--i)*120deg)) translateX(23cqw)}
+.orbithop i,.murimbackpack i,.ninelives i {position:absolute;color:#80ecff;animation:orbit 4s linear infinite;transform:rotate(calc(var(--i)*120deg)) translateX(23cqw)}
 .card figure {container-type:inline-size}
 @keyframes orbit {to{transform:rotate(calc(360deg + var(--i)*120deg)) translateX(23cqw)}}
 .murimbackpack i {color:#ffda66;text-shadow:0 0 15px orange;animation:orbit 2s linear infinite}
+.ninelives i {color:#ff6b7d}
 .murimbackpack b {background:radial-gradient(circle,transparent 27%,#ffcd47b0 33%,#e0661300 44%)}
 .quiet .card img,.quiet .owlhead {transition:none;transform:none}
