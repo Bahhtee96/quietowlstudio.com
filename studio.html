@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Studio editor · Quiet Owl</title><meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css?v=4"><link rel="stylesheet" href="forest.css?v=3"><link rel="stylesheet" href="sky.css?v=1">
+<style>
+main {width:min(900px,92vw);margin:40px auto}a,h1{color:var(--gold)}h1{font-size:44px;margin:12px 0}
+label {display:block;color:#cfdbef;font-size:15px;margin:14px 0}
+input:not([type=checkbox]),textarea,select {display:block;width:100%;background:#101e38;color:#fffae8;font:16px system-ui;border:1px solid #384764;border-radius:10px;padding:12px;margin-top:6px}
+section{display:grid;grid-template-columns:1fr 1fr;gap:18px}img{max-width:100%;max-height:180px}button{margin:6px 8px 6px 0}p{color:#ccdcf1}
+#message{color:var(--gold);display:block;margin:16px 0}fieldset{border:0;padding:0;min-width:0}
+@media(max-width:620px){section{display:block}}
+</style></head><body class="home editor"><main>
+<a href="./">← Quiet Owl Studio</a><h1>Studio editor</h1>
+<p>Drafts stay on this device. Only people with repository write access can publish. Never include private information.</p>
+<fieldset disabled id="panel">
+<label>Homepage announcement<textarea rows="2" id="news" maxlength="500"></textarea></label>
+<label>Game<select id="choose"></select></label>
+<button id="add">Add game</button><button id="remove">Remove game</button>
+<section><label>Title<input id="name" maxlength="70"></label><label>Genre<input id="tag" maxlength="60"></label></section>
+<label>Description or development update<textarea id="description" rows="4"></textarea></label>
+<section><label>Release status<input id="status"></label><label>Store or trailer link<input id="url" type="url" placeholder="https://"></label></section>
+<label><input type="checkbox" id="upcoming"> Show in the Observatory</label>
+<section><div><label>Artwork or icon<input id="icon" type="file" accept="image/png,image/jpeg,image/webp"></label><img id="iconView" alt=""></div>
+<div><label>Screenshot<input id="shot" type="file" accept="image/png,image/jpeg,image/webp"></label><img id="shotView" alt=""></div></section>
+<h2>Publish changes</h2>
+<p>Save the catalog, then upload it to the root of the main branch as <strong>catalog.json</strong> and commit. Check for newer changes before replacing the file. Refresh the homepage once GitHub Pages finishes publishing.</p>
+<button id="export">Download catalog.json</button><a href="https://github.com/Bahhtee96/quietowlstudio.com/upload/main" target="_blank" rel="noopener">Open GitHub upload ↗</a>
+<p><button id="discard">Discard draft and load published version</button></p>
+</fieldset><output role="status" id="message">Loading catalog…</output>
+<script src="editor.js"></script></main></body></html>

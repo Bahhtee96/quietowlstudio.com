@@ -6,6 +6,35 @@
   const note = document.getElementById('board-note');
   const reset = document.getElementById('board-reset');
   let cells;
+  const daily=document.getElementById('daily');
+  let race=false, started, day, timer, faults;
+  daily.onclick=()=>{
+    clearInterval(timer);
+    day=Math.floor(Date.now()/86400000);
+    race=true;
+    faults=0;
+    deal();
+    board.scrollIntoView({block:'center'});
+    started=performance.now();
+    function tick(){
+      const seconds=Math.ceil(60-(performance.now()-started)/1000);
+      if(seconds<=0){
+        clearInterval(timer);race=false;
+        note.textContent='Time’s up. Finish for practice or start the daily again.';
+      }else note.textContent=seconds+'s · '+left()+' arrows · '+faults+' blocked';
+    }
+    tick(); timer=setInterval(tick,500);
+  };
+  function finish(){
+    const elapsed=performance.now()-started;
+    if(!race)return;
+    clearInterval(timer);race=false;
+    if(elapsed>60000){note.textContent='Time’s up. Try the daily again.';return}
+    const points=Math.max(1,6000-Math.ceil(elapsed/10)-faults*100);
+    note.textContent='Cleared in '+(elapsed/1000).toFixed(1)+'s · '+points+' points!';
+    window.dispatchEvent(new CustomEvent('result',{detail:{points,day}}));
+  }
+
 
   // An arrow can leave when every cell between it and the edge it points at is empty.
   function free(c, i) {
@@ -29,7 +58,8 @@
   function left() { return cells.filter(d => d != null).length; }
 
   function deal() {
-    do cells = Array.from({ length: N * N }, () => Math.random() * 4 | 0); while (!solvable(cells));
+    if(race)cells=dailyBoard(day);
+    else do cells = Array.from({ length: N * N }, () => Math.random() * 4 | 0); while (!solvable(cells));
     board.querySelectorAll('.tile').forEach(t => t.remove());
     cells.forEach((d, i) => {
       const t = document.createElement('button');
@@ -47,6 +77,7 @@
 
   function tap(t, i) {
     if (!free(cells, i)) {
+      if(race)faults++;
       t.classList.add('nope');
       note.textContent = 'That one is blocked. Clear its path first.';
       return;
@@ -56,11 +87,12 @@
     t.disabled = true;
     const n = left();
     note.textContent = n ? `${n} ${n > 1 ? 'arrows' : 'arrow'} left` : 'Cleared. Arrowquilt has a thousand more of these.';
+    if(!n){finish();window.dispatchEvent(new Event("cleared"))}
     // Disabling the tapped tile drops keyboard focus, so hand it to the next thing to press.
     (board.querySelector('.tile:not(:disabled)') || reset).focus({ preventScroll: true });
   }
 
-  reset.onclick = deal;
+  reset.onclick = () => {clearInterval(timer);race=false;deal()};
   deal();
 
   if (matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches)

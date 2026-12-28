@@ -8,6 +8,7 @@
   <link rel="icon" href="logo-mark.svg?v=2" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=4">
   <link rel="stylesheet" href="forest.css?v=3">
+  <link rel="stylesheet" href="sky.css?v=1">
   <meta name="theme-color" content="#050c20">
 </head>
 <body class="home">
@@ -21,6 +22,7 @@
       <div class="view">
         <div class="scene">
           <img src="moonrise.webp" width="1942" height="809" alt="" fetchpriority="high">
+          <div class="sun"></div>
           <svg aria-hidden="true" viewBox="0 0 1942 809">
             <defs>
               <radialGradient id="iris">
@@ -55,6 +57,7 @@
    <g transform="translate(630 0) scale(-1 1)"><g class="plume" clip-path="url(#plumes)"><use href="#paint" transform="translate(630 0) scale(-1 1)"/></g></g>
    <g class="owlhead">
     <use href="#paint" clip-path="url(#face)"/>
+    <g class="gift" fill="#ffe5a0" stroke="#724817" stroke-width="2"><path d="M315 306 Q355 320 382 282 Q350 263 315 306Z"/><path d="M311 310L372 287" fill="none"/></g>
     <g transform="translate(-1200 0)">
             <g transform="translate(1463 257)">
               <circle r="25" fill="url(#iris)"/>
@@ -76,6 +79,7 @@
           <button class="seal west" aria-label="Golden circle on the left branch" aria-pressed="false"></button>
           <button class="seal east" aria-label="Golden circle on the right branch" aria-pressed="false"></button>
         </div>
+        <canvas id="clouds" aria-hidden="true"></canvas>
       </div>
       <div class="copy">
         <h1>Quiet minds.<br><em>Extraordinary worlds.</em></h1>
@@ -85,8 +89,21 @@
       </div>
       <button class="motion" aria-label="Pause animation" title="Pause animation" hidden>Ⅱ</button>
     </section>
+    <section class="tools" aria-label="Forest controls">
+      <div class="choices">
+        <select id="light" aria-label="Time of day">
+          <option value="auto">Local time</option><option value="dawn">Sunrise</option><option value="day">Daylight</option><option value="dusk">Sunset</option><option value="night">Moonlight</option>
+        </select>
+        <select id="weather" aria-label="Forest weather">
+          <option value="clear">Clear sky</option><option value="rain">Rain</option><option value="snow">Snow</option><option value="storm">Thunderstorm</option><option value="stars">Shooting stars</option><option value="eclipse">Eclipse</option>
+        </select>
+        <button id="snack" title="Tap, or drag the berry to the owl"><span aria-hidden="true">🍓</span> Feed owl</button>
+      </div>
+      <output id="response">Tap the owl three times to see it fly.</output>
+    </section>
+    <aside hidden id="news"></aside>
     <section id="games" class="shelf">
-      <h2>Our games</h2>
+      <h2>Our games</h2><div class="shortcuts"><a href="#outlook">Upcoming games</a><a href="#door">The door</a><a href="#collection">Badges</a></div>
       <div class="cards">
         <a href="#numberweave" class="card numberweave" aria-haspopup="dialog">
           <figure><img src="numberweave-icon.png" alt=""><b aria-hidden="true"><i style="--i:0">3</i><i style="--i:1">+</i><i style="--i:2">4</i><i style="--i:3">=</i><i style="--i:4">7</i></b></figure>
@@ -162,6 +179,9 @@
         <small>QUIET OWL ARCADE</small>
         <h2>Uncover the owl</h2>
         <p>Clear all 16 arrows in this mini version of Arrowquilt. Each arrow needs a clear path to the edge.</p>
+        <div class="shortcuts"><button id="daily">60-second daily</button><button id="pairs">Memory tiles</button></div>
+        <p id="weekly"></p><p id="best"></p>
+        <button id="share" hidden>Share result</button><output id="shared"></output>
       </div>
       <div class="puzzle">
         <div class="board" id="board"><img src="logo-mark.svg?v=2" alt="The Quiet Owl Studio owl"></div>
@@ -169,6 +189,28 @@
         <button id="board-reset" hidden>New board</button>
       </div>
     </section>
+    <section id="outlook" class="shelf">
+      <small>THE OBSERVATORY</small>
+      <h2>On the horizon</h2>
+      <div class="previews"></div>
+      <p class="fine">Request early access by email. Your mail app opens a draft for you to review and send.</p>
+    </section>
+    <section id="door" class="shelf">
+      <div class="portal" aria-hidden="true"><div class="gate"></div><div class="gate right"></div></div>
+      <div>
+        <small>HUMANITY VS. THE DOOR</small>
+        <h2>Three keys. One door.</h2>
+        <p id="keys"></p>
+        <button id="knock">Knock</button>
+        <p id="whisper" role="status"></p>
+      </div>
+    </section>
+    <section id="collection" class="shelf">
+      <small>YOUR COLLECTION</small><h2>Forest badges</h2>
+      <p id="record"></p><div id="badges"></div>
+      <p class="fine">Progress and weekly scores stay in this browser. Clearing site data resets them.</p>
+    </section>
+    <dialog id="details"><button class="close" aria-label="Close">×</button><article></article></dialog>
     <dialog id="intro" aria-label="Studio intro">
       <button class="close" aria-label="Close">×</button>
         <video muted playsinline preload="none" controls poster="owl-poster.webp" width="720" height="720" aria-label="Quiet Owl Studio">
@@ -209,7 +251,10 @@
     <a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a>
     <span>© 2026 Quiet Owl Studio</span>
   </footer>
-  <script src="play.js?v=4"></script>
+  <script src="daily.js"></script>
+  <script src="play.js?v=5"></script>
   <script src="forest.js?v=3"></script>
+  <script src="sky.js?v=1"></script>
+  <script src="studio.js"></script>
 </body>
 </html>

@@ -1,0 +1,73 @@
+{
+  "news": "",
+  "games": [
+    {
+      "id": "numberweave",
+      "name": "Numberweave",
+      "tag": "Math crossword",
+      "description": "A calm, clever crossword made of sums. Fill every equation, across and down, and weave a picture with every level you finish. 10,000 levels and a new puzzle every day.",
+      "status": "Coming soon to Google Play",
+      "icon": "numberweave-icon.png",
+      "shot": "numberweave-shot.png",
+      "upcoming": false
+    },
+    {
+      "id": "arrowquilt",
+      "name": "Arrowquilt",
+      "tag": "Arrow puzzle",
+      "description": "Tap an arrow and it slides off the board, if nothing is in its way. Clear the tangle one arrow at a time and uncover the hidden picture. Over 1,000 levels, every one tested to be solvable.",
+      "status": "Coming soon to Google Play and the App Store",
+      "icon": "arrowquilt-icon.png",
+      "shot": "arrowquilt-shot.png",
+      "upcoming": false
+    },
+    {
+      "id": "orbithop",
+      "name": "Orbit Hop",
+      "tag": "Space jump",
+      "description": "One tap launches your ship from planet to planet. Time it right for a perfect landing, chain perfects into combos, and collect cute ships as you hop through space. A Star Pass brings new rewards each season.",
+      "status": "Coming soon to Google Play",
+      "icon": "orbithop-icon.png",
+      "shot": "orbithop-shot.png",
+      "upcoming": false
+    },
+    {
+      "id": "murimbackpack",
+      "name": "Murim Backpack",
+      "tag": "Martial arts strategy",
+      "description": "Pack swords, elixirs and talismans into your bag like a puzzle, then watch them fight on their own. Pick from 21 heroes of the martial arts sects, fuse matching treasures into stronger ones, and win ten duels to become Murim Champion.",
+      "status": "Coming soon to Google Play",
+      "icon": "murimbackpack-icon.png",
+      "shot": "murimbackpack-shot.png",
+      "upcoming": false
+    },
+    {
+      "name": "Nine Lives",
+      "tag": "Rooftop arcade",
+      "description": "Leap across the rooftops at twilight. How far can nine lives take you?",
+      "upcoming": true,
+      "status": "In development"
+    },
+    {
+      "name": "Hero Ascension",
+      "tag": "Fantasy action",
+      "description": "Choose a hero and aim each shot through a field of enemies.",
+      "upcoming": true,
+      "status": "In development"
+    },
+    {
+      "name": "Humanity vs. The Door",
+      "tag": "Mystery",
+      "description": "A single door stands between humanity and an unknown world. Find its three keys below.",
+      "upcoming": true,
+      "status": "In development"
+    },
+    {
+      "name": "Untitled horror game",
+      "tag": "Survival horror",
+      "description": "A new horror project taking shape in Unreal Engine. Details are under wraps.",
+      "upcoming": true,
+      "status": "In development"
+    }
+  ]
+}
