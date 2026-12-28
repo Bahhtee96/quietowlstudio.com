@@ -5,21 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Quiet Owl Studio: mobile games</title>
   <meta name="description" content="Quiet Owl Studio makes calm, cozy mobile games.">
-  <link rel="icon" href="logo-mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link rel="icon" href="logo-mark.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=4">
 </head>
-<body>
+<body class="home">
   <header>
-    <a href="./"><img src="logo.svg" alt="Quiet Owl Studio"></a>
+    <a href="./"><img src="logo.svg?v=2" alt="Quiet Owl Studio"></a>
     <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
   </header>
 
   <main>
     <section class="hero">
-      <h1>Small, thoughtful games for your phone.</h1>
-      <div class="board" id="board"><img src="logo-mark.svg" alt="The Quiet Owl Studio owl"></div>
-      <p class="board-note" id="board-note" aria-live="polite"></p>
-      <button id="board-reset" hidden>New board</button>
+      <div class="studio">
+        <video muted playsinline preload="none" poster="owl-poster.webp" width="720" height="720" aria-label="Quiet Owl Studio">
+          <source src="owl-intro.mp4" type="video/mp4">
+        </video>
+        <h1>Small, thoughtful games for your phone.</h1>
+      </div>
+      <div class="puzzle">
+        <div class="board" id="board"><img src="logo-mark.svg?v=2" alt="The Quiet Owl Studio owl"></div>
+        <p class="board-note" id="board-note" aria-live="polite"></p>
+        <button id="board-reset" hidden>New board</button>
+      </div>
     </section>
 
     <section class="band numberweave">
@@ -82,6 +89,6 @@
     <a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a>
     © 2026 Quiet Owl Studio
   </footer>
-  <script src="play.js?v=2"></script>
+  <script src="play.js?v=3"></script>
 </body>
 </html>

@@ -73,3 +73,10 @@
       s.onpointerleave = () => s.removeAttribute('style');
     });
 })();
+
+const intro = document.querySelector('.studio video');
+if (intro && matchMedia('(prefers-reduced-motion: no-preference)').matches &&
+    !navigator.connection?.saveData) {
+  intro.muted = true;
+  intro.play().catch(() => { /* The poster stays visible when autoplay is blocked. */ });
+}
