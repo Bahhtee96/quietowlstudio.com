@@ -7,33 +7,80 @@
   <meta name="description" content="Quiet Owl Studio makes calm, cozy mobile games.">
   <link rel="icon" href="logo-mark.svg?v=2" type="image/svg+xml">
   <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="forest.css">
+  <meta name="theme-color" content="#050c20">
 </head>
 <body class="home">
   <header>
     <a href="./"><img src="logo.svg?v=2" alt="Quiet Owl Studio"></a>
-    <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
-  </header>
 
+    <nav><a href="#games">Games</a><a href="#arcade">Arcade</a><a href="support.html">Support</a></nav>
+  </header>
   <main>
-    <section class="hero">
-      <div class="studio">
-        <video muted playsinline preload="none" poster="owl-poster.webp" width="720" height="720" aria-label="Quiet Owl Studio">
-          <source src="owl-intro.mp4" type="video/mp4">
-        </video>
-        <h1>Small, thoughtful games for your phone.</h1>
+    <section class="forest">
+      <div class="view" aria-hidden="true">
+        <div class="scene">
+          <img src="moonrise.webp" width="1942" height="809" alt="" fetchpriority="high">
+          <svg viewBox="0 0 1942 809">
+            <defs>
+              <radialGradient id="iris">
+                <stop offset=".54" stop-color="#b45c0c"/>
+                <stop offset=".88" stop-color="#ffbe28"/>
+                <stop offset="1" stop-color="#ffbb22" stop-opacity="0"/>
+              </radialGradient>
+              <g id="pupil">
+                <circle r="18" fill="#050b12"/>
+                <circle cx="-10" cy="-10" r="3.8" fill="#fffeed"/>
+                <circle cx="8" cy="-8" r="1.6" fill="#daeeff"/>
+              </g>
+            </defs>
+            <g transform="translate(1463 257)">
+              <circle r="25" fill="url(#iris)"/>
+              <g class="gaze"><use href="#pupil"/></g>
+              <ellipse class="lid" transform="scale(1 0)" rx="30" ry="28" fill="#382a27"/>
+            </g>
+            <g transform="translate(1565 257)">
+              <circle r="25" fill="url(#iris)"/>
+              <g class="gaze"><use href="#pupil"/></g>
+              <ellipse class="lid" transform="scale(1 0)" rx="30" ry="28" fill="#382a27"/>
+            </g>
+          </svg>
+        </div>
       </div>
-      <div class="puzzle">
-        <div class="board" id="board"><img src="logo-mark.svg?v=2" alt="The Quiet Owl Studio owl"></div>
-        <p class="board-note" id="board-note" aria-live="polite"></p>
-        <button id="board-reset" hidden>New board</button>
+      <div class="copy">
+        <h1>Quiet minds.<br><em>Extraordinary worlds.</em></h1>
+        <p>Small, thoughtful games for your phone.</p>
+        <div class="actions"><a class="primary" href="#games">Explore games <span aria-hidden="true">↓</span></a>
+        <a class="secondary" href="#arcade"><span aria-hidden="true">▶</span> Play now</a></div>
+      </div>
+      <button class="motion" aria-label="Pause animation" title="Pause animation" hidden>Ⅱ</button>
+    </section>
+    <section id="games" class="shelf">
+      <h2>Our games</h2>
+      <div class="cards">
+        <a href="#numberweave" class="card numberweave" aria-haspopup="dialog">
+          <img src="numberweave-icon.png" alt="">
+          <div><strong>Numberweave</strong><span>Math crossword</span></div>
+        </a>
+        <a href="#arrowquilt" class="card arrowquilt" aria-haspopup="dialog">
+          <img src="arrowquilt-icon.png" alt="">
+          <div><strong>Arrowquilt</strong><span>Arrow puzzle</span></div>
+        </a>
+        <a href="#orbithop" class="card orbithop" aria-haspopup="dialog">
+          <img src="orbithop-icon.png" alt="">
+          <div><strong>Orbit Hop</strong><span>Space jump</span></div>
+        </a>
+        <a href="#murimbackpack" class="card murimbackpack" aria-haspopup="dialog">
+          <img src="murimbackpack-icon.png" alt="">
+          <div><strong>Murim Backpack</strong><span>Martial arts strategy</span></div>
+        </a>
       </div>
     </section>
-
-    <section class="band numberweave">
+    <section id="numberweave" class="band numberweave" aria-labelledby="numberweave-title">
       <div class="band-in">
         <div>
           <img class="icon" src="numberweave-icon.png" alt="">
-          <h2>Numberweave: Math Crossword</h2>
+          <h2 id="numberweave-title">Numberweave: Math Crossword</h2>
           <p>A calm, clever crossword made of sums. Fill every equation, across and down, and weave a picture with every level you finish. 10,000 levels and a new puzzle every day.</p>
           <p class="stores">
             <!-- When live, swap the span for: <a href="https://play.google.com/store/apps/details?id=com.temurixgames.numberweave">Google Play</a> -->
@@ -43,52 +90,68 @@
         </div>
         <img class="shot" src="numberweave-shot.png" alt="Numberweave puzzle screen" width="1080" height="1920" loading="lazy">
       </div>
-    </section>
-
-    <section class="band arrowquilt">
+        </section>
+    <section id="arrowquilt" class="band arrowquilt" aria-labelledby="arrowquilt-title">
       <div class="band-in">
         <div>
           <img class="icon" src="arrowquilt-icon.png" alt="">
-          <h2>Arrowquilt: Arrow Puzzle</h2>
+          <h2 id="arrowquilt-title">Arrowquilt: Arrow Puzzle</h2>
           <p>Tap an arrow and it slides off the board, if nothing is in its way. Clear the tangle one arrow at a time and uncover the hidden picture. Over 1,000 levels, every one tested to be solvable.</p>
           <p class="stores"><span class="soon">Coming soon to Google Play and the App Store</span></p>
           <p class="legal"><a href="arrowquilt-privacy.html">Privacy policy</a> and <a href="arrowquilt-terms.html">terms</a></p>
         </div>
         <img class="shot" src="arrowquilt-shot.png" alt="Arrowquilt puzzle screen" width="1080" height="1920" loading="lazy">
       </div>
-    </section>
-
-    <section class="band orbithop">
+        </section>
+    <section id="orbithop" class="band orbithop" aria-labelledby="orbithop-title">
       <div class="band-in">
         <div>
           <img class="icon" src="orbithop-icon.png" alt="">
-          <h2>Orbit Hop: Space Jump</h2>
+          <h2 id="orbithop-title">Orbit Hop: Space Jump</h2>
           <p>One tap launches your ship from planet to planet. Time it right for a perfect landing, chain perfects into combos, and collect cute ships as you hop through space. A Star Pass brings new rewards each season.</p>
           <p class="stores"><span class="soon">Coming soon to Google Play</span></p>
           <p class="legal"><a href="orbithop-privacy.html">Privacy policy</a></p>
         </div>
         <img class="shot" src="orbithop-shot.png" alt="Orbit Hop: a rocket hopping between smiling planets" width="1080" height="1920" loading="lazy">
       </div>
-    </section>
-
-    <section class="band murimbackpack">
+        </section>
+    <section id="murimbackpack" class="band murimbackpack" aria-labelledby="murimbackpack-title">
       <div class="band-in">
         <div>
           <img class="icon" src="murimbackpack-icon.png" alt="">
-          <h2>Murim Backpack</h2>
+          <h2 id="murimbackpack-title">Murim Backpack</h2>
           <p>Pack swords, elixirs and talismans into your bag like a puzzle, then watch them fight on their own. Pick from 21 heroes of the martial arts sects, fuse matching treasures into stronger ones, and win ten duels to become Murim Champion.</p>
           <p class="stores"><span class="soon">Coming soon to Google Play</span></p>
           <p class="legal"><a href="murimbackpack-privacy.html">Privacy policy</a> and <a href="murimbackpack-delete.html">account deletion</a></p>
         </div>
         <img class="shot" src="murimbackpack-shot.png" alt="Murim Backpack: two martial artists fight with the items in their bags" width="1080" height="1920" loading="lazy">
       </div>
+        </section>
+    <section id="arcade">
+      <div>
+        <small>QUIET OWL ARCADE</small>
+        <h2>Uncover the owl</h2>
+        <p>Clear all 16 arrows in this mini version of Arrowquilt. Each arrow needs a clear path to the edge.</p>
+      </div>
+      <div class="puzzle">
+        <div class="board" id="board"><img src="logo-mark.svg?v=2" alt="The Quiet Owl Studio owl"></div>
+        <p class="board-note" id="board-note" aria-live="polite"></p>
+        <button id="board-reset" hidden>New board</button>
+      </div>
     </section>
+    <dialog id="intro" aria-label="Studio intro">
+      <button class="close" aria-label="Close">×</button>
+        <video muted playsinline preload="none" controls poster="owl-poster.webp" width="720" height="720" aria-label="Quiet Owl Studio">
+          <source src="owl-intro.mp4" type="video/mp4">
+        </video>
+    </dialog>
   </main>
-
   <footer>
+    <a href="owl-intro.mp4" id="watch">Watch studio intro</a>
     <a href="support.html">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a>
-    © 2026 Quiet Owl Studio
+    <span>© 2026 Quiet Owl Studio</span>
   </footer>
-  <script src="play.js?v=3"></script>
+  <script src="play.js?v=4"></script>
+  <script src="forest.js"></script>
 </body>
 </html>
